@@ -1,0 +1,1 @@
+print('Indexing repo (mock)...')
